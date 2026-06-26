@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --color-portfolio-bg: #f5f2ea;
+  --color-portfolio-card: #fcfaf5;
+  --color-portfolio-muted: #9c9991;
+  --color-portfolio-muted-2: #cecac2;
+  --color-portfolio-foreground: #2c2a26;
+  --color-portfolio-border: #e2ded6;
+  --color-portfolio-accent: #5b5bd6;
+  --color-portfolio-accent-soft: #ebeaf5;
+  --color-portfolio-accent-hover: #4a4abc;
+  --color-portfolio-ring: #5b5bd6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-portfolio-bg: #181712;
+    --color-portfolio-card: #201f1a;
+    --color-portfolio-muted: #7d7b74;
+    --color-portfolio-muted-2: #44423c;
+    --color-portfolio-foreground: #e5e2db;
+    --color-portfolio-border: #34322c;
+    --color-portfolio-accent: #9b9be8;
+    --color-portfolio-accent-soft: #222033;
+    --color-portfolio-accent-hover: #aaaaf0;
+    --color-portfolio-ring: #9b9be8;
+  }
+}
+
+/* Inter latin subset only (auto-hosted) */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  src: url('@fontsource/inter/files/inter-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  src: url('@fontsource/inter/files/inter-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('@fontsource/inter/files/inter-latin-700-normal.woff2') format('woff2');
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-portfolio-bg);
+  color: var(--color-portfolio-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle grid background */
+.bg-grid {
+  background-image:
+    linear-gradient(var(--color-portfolio-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-portfolio-border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, black 20%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, black 20%, transparent 70%);
+}

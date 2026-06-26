@@ -1,0 +1,54 @@
+{
+  "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=Felix&backgroundColor=b6e3f4",
+  "name": "Alex Chen",
+  "tagline": "Full-Stack Developer & Designer",
+  "bio": "Crafting digital experiences with modern web technologies. Building beautiful, performant applications that people love to use.",
+  "location": "San Francisco, CA",
+  "links": [
+    {
+      "label": "My Blog",
+      "url": "https://blog.example.com",
+      "description": "Thoughts on tech, design & life",
+      "icon": "hashnode"
+    },
+    {
+      "label": "Open Source Guide",
+      "url": "https://opensource.guide",
+      "description": "Contributing to the community",
+      "icon": "opensourceinitiative"
+    },
+    {
+      "label": "Portfolio v2",
+      "url": "https://v2.example.com",
+      "description": "Previous iteration",
+      "icon": "lighthouse"
+    },
+    {
+      "label": "Dribbble Shots",
+      "url": "https://dribbble.com/alexchen",
+      "description": "UI/UX design explorations",
+      "icon": "dribbble"
+    },
+    {
+      "label": "Hugo Blog",
+      "url": "https://hugo.example.com",
+      "description": "Built with Hugo static site generator",
+      "icon": "hugo"
+    },
+    {
+      "label": "Bilibili Channel",
+      "url": "https://space.bilibili.com/example",
+      "description": "Video tutorials & vlogs",
+      "icon": "bilibili"
+    }
+  ],
+  "socials": [
+    { "label": "GitHub", "url": "https://github.com/alexchen", "icon": "github" },
+    { "label": "X / Twitter", "url": "https://x.com/alexchen", "icon": "x" },
+    { "label": "Bluesky", "url": "https://bsky.app/profile/alexchen.bsky.social", "icon": "bluesky" },
+    { "label": "YouTube", "url": "https://youtube.com/@alexchen", "icon": "youtube" },
+    { "label": "WeChat", "url": "https://weixin.qq.com", "icon": "wechat" },
+    { "label": "QQ", "url": "https://im.qq.com", "icon": "qq" },
+    { "label": "Email", "url": "mailto:hello@alexchen.dev", "icon": "maildotru" }
+  ]
+}
