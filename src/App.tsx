@@ -28,12 +28,12 @@ export default function App() {
       </div>
 
       {/* ── Card stack ────────────────────────────────────── */}
-      <div className="relative w-full max-w-lg mx-auto">
+      <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl mx-auto">
 
         {/* Outer card (frame) */}
         <div className="rounded-2xl border border-portfolio-border/15 bg-portfolio-card/40 p-1.5 shadow-lg shadow-black/5">
           {/* Inner card (content) */}
-          <div className="rounded-xl border border-portfolio-border/30 bg-portfolio-card p-5 shadow-sm space-y-5">
+          <div className="rounded-xl border border-portfolio-border/30 bg-portfolio-card p-5 sm:p-6 lg:p-8 shadow-sm space-y-5 sm:space-y-6">
             {/* Avatar + Name (side-by-side) */}
             <AvatarSection
               avatarUrl={profile.avatarUrl}
