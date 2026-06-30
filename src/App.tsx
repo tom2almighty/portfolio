@@ -39,6 +39,7 @@ export default function App() {
               avatarUrl={profile.avatarUrl}
               name={profile.name}
               tagline={profile.tagline}
+              location={profile.location}
             />
 
             {/* Bio */}

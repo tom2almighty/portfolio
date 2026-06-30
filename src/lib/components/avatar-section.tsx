@@ -1,14 +1,16 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { MapPin } from 'lucide-react'
 
 interface AvatarSectionProps {
   avatarUrl: string
   name: string
   tagline: string
+  location?: string
 }
 
-export function AvatarSection({ avatarUrl, name, tagline }: AvatarSectionProps) {
+export function AvatarSection({ avatarUrl, name, tagline, location }: AvatarSectionProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -52,6 +54,12 @@ export function AvatarSection({ avatarUrl, name, tagline }: AvatarSectionProps) 
             {tagline}
           </span>
         </div>
+        {location && (
+          <p className="flex items-center gap-1 mt-1 text-[11px] text-portfolio-muted/70">
+            <MapPin size={10} />
+            {location}
+          </p>
+        )}
       </motion.div>
     </motion.div>
   )

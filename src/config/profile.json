@@ -1,54 +1,49 @@
 {
-  "avatarUrl": "https://api.dicebear.com/9.x/avataaars/svg?seed=Felix&backgroundColor=b6e3f4",
-  "name": "Alex Chen",
-  "tagline": "Full-Stack Developer & Designer",
-  "bio": "Crafting digital experiences with modern web technologies. Building beautiful, performant applications that people love to use.",
-  "location": "San Francisco, CA",
+  "avatarUrl": "https://api.dicebear.com/10.x/open-peeps/svg?seed=o3m9w4wi",
+  "name": "Tom Almighty",
+  "tagline": "开发爱好者",
+  "bio": "不是专业程序员, 是个有点强迫症的 vibecoding 爱好者, 靠直觉和 AI 协作写代码, 执着于把每个细节调到自己满意。",
+  "location": "中国",
   "links": [
     {
-      "label": "My Blog",
-      "url": "https://blog.example.com",
-      "description": "Thoughts on tech, design & life",
+      "label": "个人博客",
+      "url": "https://blog.grewc.com",
+      "description": "个人记录",
       "icon": "hashnode"
     },
     {
-      "label": "Open Source Guide",
-      "url": "https://opensource.guide",
-      "description": "Contributing to the community",
-      "icon": "opensourceinitiative"
-    },
-    {
-      "label": "Portfolio v2",
-      "url": "https://v2.example.com",
-      "description": "Previous iteration",
-      "icon": "lighthouse"
-    },
-    {
-      "label": "Dribbble Shots",
-      "url": "https://dribbble.com/alexchen",
-      "description": "UI/UX design explorations",
-      "icon": "dribbble"
-    },
-    {
-      "label": "Hugo Blog",
-      "url": "https://hugo.example.com",
-      "description": "Built with Hugo static site generator",
+      "label": "Hugo Narrow",
+      "url": "https://tom2almighty.github.io/hugo-narrow/",
+      "description": "强迫症写的 Hugo 主题",
       "icon": "hugo"
     },
     {
-      "label": "Bilibili Channel",
-      "url": "https://space.bilibili.com/example",
-      "description": "Video tutorials & vlogs",
-      "icon": "bilibili"
+      "label": "Astro Narrow",
+      "url": "https://tom2almighty.github.io/astro-narrow/",
+      "description": "Hugo Narrow 的 Astro 版本",
+      "icon": "astro"
+    },
+    {
+      "label": "vodhub",
+      "url": "https://github.com/tom2almighty/vodhub",
+      "description": "聚合影视播放",
+      "icon": "netflix"
+    },
+    {
+      "label": "网盘",
+      "url": "https://pan.grewc.com",
+      "description": "网盘聚合",
+      "icon": "alist"
+    },
+    {
+      "label": "服务器监控",
+      "url": "https://probe.grewc.com",
+      "description": "个人服务器监控",
+      "icon": "server"
     }
   ],
   "socials": [
-    { "label": "GitHub", "url": "https://github.com/alexchen", "icon": "github" },
-    { "label": "X / Twitter", "url": "https://x.com/alexchen", "icon": "x" },
-    { "label": "Bluesky", "url": "https://bsky.app/profile/alexchen.bsky.social", "icon": "bluesky" },
-    { "label": "YouTube", "url": "https://youtube.com/@alexchen", "icon": "youtube" },
-    { "label": "WeChat", "url": "https://weixin.qq.com", "icon": "wechat" },
-    { "label": "QQ", "url": "https://im.qq.com", "icon": "qq" },
-    { "label": "Email", "url": "mailto:hello@alexchen.dev", "icon": "maildotru" }
+    { "label": "GitHub", "url": "https://github.com/tom2almighty", "icon": "github" },
+    { "label": "Email", "url": "mailto:bboyc80@gmail.com", "icon": "maildotru" }
   ]
 }
